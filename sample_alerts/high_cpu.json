@@ -1,0 +1,7 @@
+{
+  "source": "prometheus",
+  "metric": "cpu_utilization",
+  "value": 92,
+  "threshold": 40,
+  "resource": "payments-api-deployment/pod-7c9f4"
+}
